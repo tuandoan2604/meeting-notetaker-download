@@ -28,3 +28,7 @@ Mở [trang phát hành mới nhất](https://github.com/tuandoan2604/meeting-no
 ## Dữ liệu và quyền riêng tư
 
 Ghi chú được lưu trên máy của bạn. Âm thanh, chữ và ảnh slide được gửi tới AssemblyAI để xử lý. Hãy xin phép người tham gia trước khi ghi.
+
+## Phần mềm bên thứ ba
+
+Ứng dụng đi kèm [FFmpeg](https://ffmpeg.org) (giấy phép GPL v3, [mã nguồn](https://ffmpeg.org/download.html), [bản dựng](https://ffmpeg.martin-riedl.de)) và [Deno](https://github.com/denoland/deno) (giấy phép MIT).
